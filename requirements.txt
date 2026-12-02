@@ -1,0 +1,7 @@
+fastapi[standard]==0.165.0
+uvicorn==0.55.0
+pydantic==2.14.4
+pydantic-settings==2.16.3
+celery[redis]==5.7.0
+redis==8.2.0
+flower==2.2.0
